@@ -1,46 +1,73 @@
-# 👋 Hi, I’m Michael Palmer  
 
-Welcome to my GitHub!  
-I’m a data-driven technical professional with a foundation in **electronic engineering, data analytics, and automation systems**.  
-I recently completed the **IBM Data Science Professional Certificate**, where I built Python-based analytics pipelines and explored how data operations, automation, and AI can power the clean energy transition.
+# Hi, I'm Michael Palmer
 
----
+**BAS Controls Programmer | HVAC Automation | DDC Programming | Systems Integration**
 
-### 🔧 **What I Work On**
-- **Data Analytics & Visualization** – Python (**Pandas**, **NumPy**, **Matplotlib**, **Plotly**), Jupyter, Excel automation  
-- **Database & Querying** – **SQL**, **MySQL**, **IBM Db2**  
-- **Automation & Systems Integration** – Python scripting, **JSON** processing, process optimization  
-- **Renewable & Energy Systems** – Controls, instrumentation, and data-driven performance analysis  
-- **Machine Learning Foundations** – Regression, classification, data pipelines, and model evaluation  
+## About Me
 
----
+I am a Building Automation Systems (BAS) Controls Programmer with a multidisciplinary engineering background in electronics, mechatronics, automation, and renewable energy systems.
 
-### 📊 **Explore My Projects**
-Below are examples of my data analytics and automation work ⬇️  
+My professional focus is the development, implementation, and optimization of HVAC control systems. I enjoy translating mechanical sequences of operation into reliable, efficient, and maintainable DDC control logic.
 
-| Project | Description | Tools |
-|----------|--------------|--------|
-| [Data-Science-Ecosystem](https://github.com/Agamemnon81/Data-Science-Ecosystem) | Overview of modern data science tools and ecosystem concepts. | Jupyter, Markdown |
-| [python-project-for-data-science](https://github.com/Agamemnon81/python-project-for-data-science) | Data extraction, transformation, and visualization using Python and Pandas. | Python, Pandas, Matplotlib |
-| [Labs_Data_Science_Methodology](https://github.com/Agamemnon81/Labs_Data_Science_Methodology) | Applied methodology for data science problem-solving and workflow design. | Python, Jupyter |
-| [Automation-Scripts](#) | (Coming soon) Python scripts for data cleaning, file automation, and reporting. | Python, JSON, Pandas |
+My long-term career focus is advanced BAS controls programming, controls system design, and senior controls engineering.
 
----
+## Technical Expertise
 
-### 🌍 **About Me**
-I bring together **hands-on engineering experience** with a passion for **data science, analytics, and automation**.  
-I’m particularly interested in how **data pipelines, low-code tools, and AI systems** can improve efficiency in energy and industrial operations.
+### BAS & Controls Engineering
+- Alerton VisualLogic DDC programming
+- Alerton Compass and controller configuration
+- Global DDC and subroutine development
+- HVAC sequence of operations implementation
+- PI/PID control loop tuning
+- Equipment staging and demand-based control
+- Control system commissioning and troubleshooting
 
-- 📚 Currently studying: Advanced analytics, ML pipelines, and clean-energy data applications  
-- ⚙️ Background: Electronics, renewable systems, and process automation  
-- 🌱 Goal: To apply data-driven insights that accelerate sustainable infrastructure and smart operations  
+### HVAC Systems
+- Air handling units and economizers
+- VAV and dual-duct terminal units
+- Airflow and static pressure control
+- Boiler and chilled water plant controls
+- Heat recovery and geothermal systems
+- Energy efficiency and equipment optimization
 
----
+### Networking & Integration
+- BACnet/IP and BACnet MS/TP
+- Alerton ACM, VLC, and VIP controllers
+- Tridium Niagara
+- BAS network architecture
+- Controller communication and integration
 
-### 📫 **Let’s Connect**
-- 💼 [LinkedIn](https://www.linkedin.com/in/michael-benjamin-palmer/)
-- 📧 michael.palmer@email.com  
-- 💻 [GitHub Portfolio](https://github.com/Agamemnon81)
+## Featured Engineering Portfolio
 
----
-⭐️ *Thanks for visiting! Feel free to explore my projects and reach out if you’d like to collaborate on data, automation, or energy-focused analytics work.*
+### [BAS / DDC Engineering Portfolio](https://github.com/Agamemnon81/BAS-DDC-Engineering-Portfolio)
+
+A growing collection of controls engineering projects, technical documentation, mathematical analysis, and practical HVAC control applications.
+
+- [Control Theory & PI Loop Tuning](https://github.com/Agamemnon81/BAS-DDC-Engineering-Portfolio/tree/main/Control_Theory/PI_Loop_Tuning)
+- [HVAC DDC Sequences](https://github.com/Agamemnon81/BAS-DDC-Engineering-Portfolio/tree/main/DDC_Sequences)
+- [BAS Network Architecture](https://github.com/Agamemnon81/BAS-DDC-Engineering-Portfolio/tree/main/BAS_Network_Architecture)
+- [BAS Trend Data Analysis](https://github.com/Agamemnon81/BAS-DDC-Engineering-Portfolio/tree/main/Trend_Data_Analysis)
+
+## Education & Certifications
+
+**Portland Community College**
+
+- AAS — Electronic Engineering Technology
+- AAS — Mechatronics, Robotics and Automation
+- AAS — Renewable Energy Systems
+
+**Additional Certification**
+- IBM Data Science Professional Certificate
+
+My background in Python, SQL, and data analytics complements my controls experience by supporting system diagnostics, trend analysis, and performance optimization.
+
+## Professional Focus
+
+- Advanced BAS programming
+- Controls system design
+- HVAC automation and optimization
+- System integration and commissioning
+- Continuous technical development
+
+Based in Oregon, United States.
+
